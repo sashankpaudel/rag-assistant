@@ -2,7 +2,7 @@
 
 Answers questions from your own text and Markdown files, with sources. BM25 finds the passages and a local model writes the answer through Ollama.
 
-I first built a version of this project in 2023-24 at Bajra Technologies. That code was lost with an old laptop, so this is a new implementation written in December 2026, not the original code.
+I first built a version of this project in 2023-24 at Bajra Technologies. That code was lost with an old laptop, so this is a new implementation written in December 2026, not the original code. It was rebuilt with AI assistance.
 
 ## Use
 
